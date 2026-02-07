@@ -1,4 +1,3 @@
-#include <string>
 #include <stdexcept>
 #include <aes.h>
 #include <modes.h>
